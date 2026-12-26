@@ -11,7 +11,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="蝦app">
-<meta name="build-version" content="20261115-ui3">
+<meta name="build-version" content="20261226-sync">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAAnElEQVR4nOWVSw6AIAwFW6Nn0PPoufU8egZNcFHTRYOkkFRAZsWCQOY9PuicA0s609UBoNdMOpaBBuN6xm5gbpA7IgpHJMOJEeHcMhm8teoVCvP7khERAPb5mVbiPUDxFokjSEzbRQNWITRC9ZesikiJN7HPDTSELYVH/SWrfjQBh6A5EYUZRNVLNFJyQjJMYTe5yT855bGLwtzgBnPiPDcd22hLAAAAAElFTkSuQmCC">
 <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACR0lEQVR4nO3dwU3DQBRF0RhBDVAP1A31QA0gmQa4YhaxJuOcs7bASFd/80Sy7ft+gb88zH4Bbpc4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDtLj7Be4sq+3p8Enn9+/D32TE3A5SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SGussnO31vHfPm6JTdjlIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEjiIE1eZQcHz7lb6xIL6hFcDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYO0xr9Dbts2+OTn6+hfdLdz2jiXgyQOkjhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJg7Tt+371H3rEp7oOevn4GXxyfL8dd7Kl1+UgiYMkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgnW2VPZm5M6/LQRIHSRwkcZDEQRIHSRwkcZDEQRIHSRwkcZDEQTpklT2ZJUbmI/Zbl4MkDpI4SOIgiYMkDpI4SOIgiYMkDpI4SOIgiYO0xvfKzjU+eC6x345zOUjiIImDJA6SOEjiIImDJA6SOEjiIImDJA6SOEj3u8ousaD6BGNulDhI4iCJgyQOkjhI4iCJgyQOkjhI4iCJg3S24W2JOe0ye1Eb5HKQxEESB0kcJHGQxEESB0kcJHGQxEESB0kcJHGQ7verQ8f32yUW1CO4HCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHKT7XWX5l8tBEgdJHCRxkMRBEgdJHCRxkMRBEgdJHCRxkMRB+gXCaD1f7bk96QAAAABJRU5ErkJggg==">
 <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAACeElEQVR4nO3dQUrEQBBAUSN6Bj2PnlvPo2dQaJduk/k0kw7vrZuhBz616YJsY4wHuNXjvS/A2gREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCRP977AXN/vz/sPv3z8zLvJVZlAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJL11jnOsKFx6A6HLLdSYgKRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMkpXuPP8MB+6BrLvZnPYwKRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASE6xznHItm37D3+9HfiDljRuYAKRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASLYxxqSfnvdBif1eP3/3Hz60+7HftbdETCASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQycXXOa7tDIsiJhCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkUx8jb+w5RYN5r3bm0AkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgkilfh7i8Q9sRy+1+HGICkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEisc/xbbu/CtzJYnoBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiOTi6xw2NGYzgUgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIZBtj3PsOZ7H/6X65N/N5TCASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiXUOEhOIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIH6Fc9d13R//MAAAAASUVORK5CYII=">
@@ -187,14 +187,40 @@ function saveData(){
 var SYNC_FILE='shrimp_health_data.json';
 var SYNC_MARKER='ShrimpHealth Sync — do not delete';
 var SYNC_POLL_MS=15000;
-var _syncPat=localStorage.getItem('sync_pat')||'';
-var _syncGistId=localStorage.getItem('sync_gist_id')||'';
-var _syncBase=localStorage.getItem('sync_base')||'';
-var _lastSyncAt=localStorage.getItem('sync_last')||'';
+// Every GitHub Pages site of this account shares one origin, hence one localStorage, so the keys
+// carry the app name. The bare sync_* keys are the old shared ones: read once, never written.
+var SYNC_KEYS={pat:'shrimp_sync_pat',gist:'shrimp_sync_gist_id',base:'shrimp_sync_base',last:'shrimp_sync_last',migrated:'shrimp_sync_migrated'};
+var _syncPat=localStorage.getItem(SYNC_KEYS.pat)||'';
+var _syncGistId=localStorage.getItem(SYNC_KEYS.gist)||'';
+var _syncBase=localStorage.getItem(SYNC_KEYS.base)||'';
+var _lastSyncAt=localStorage.getItem(SYNC_KEYS.last)||'';
 var _localDirty=false, _syncing=false, _pushTimer=null;
 
 function syncOn(){return !!_syncPat;}
 function ghHeaders(){return{'Authorization':'Bearer '+_syncPat,'Accept':'application/vnd.github+json','Content-Type':'application/json'};}
+// One-time move off the shared keys. They are only adopted when they point at the gist that holds
+// this app's file; if another app had overwritten them, sync stays off until it is enabled again.
+function migrateSharedSync(){
+  var oldPat=localStorage.getItem('sync_pat')||'',id=localStorage.getItem('sync_gist_id')||'';
+  var base=localStorage.getItem('sync_base')||'',last=localStorage.getItem('sync_last')||'';
+  if(!oldPat||_syncPat||localStorage.getItem(SYNC_KEYS.migrated))return Promise.resolve();
+  var check=!id?Promise.resolve(false):fetch('https://api.github.com/gists/'+id,{headers:{'Authorization':'Bearer '+oldPat,'Accept':'application/vnd.github+json'},cache:'no-store'})
+    .then(function(r){
+      if(r.status===404)return false;
+      if(!r.ok)throw new Error('HTTP '+r.status);   // retried on the next load
+      return r.json().then(function(g){return !!(g.files&&g.files[SYNC_FILE]);});
+    });
+  return check.then(function(mine){
+    if(_syncPat)return;   // enabled by hand in the meantime
+    if(mine){
+      _syncGistId=id;_syncBase=base;_lastSyncAt=last;_syncPat=oldPat;
+      localStorage.setItem(SYNC_KEYS.gist,id);localStorage.setItem(SYNC_KEYS.base,base);
+      localStorage.setItem(SYNC_KEYS.last,last);localStorage.setItem(SYNC_KEYS.pat,oldPat);
+      re();
+    }else toast('這台的雲端同步需要重新啟用一次');
+    localStorage.setItem(SYNC_KEYS.migrated,'1');
+  });
+}
 function dataCount(o){return(o.breaths||[]).length+(o.weights||[]).length+(o.meds||[]).length+(o.vomits||[]).length+(o.foods||[]).length+(o.foodItems||[]).length;}
 function isBusyEditing(){
   var ae=document.activeElement;
@@ -235,7 +261,7 @@ function syncFindGist(){
     .then(function(r){if(!r.ok)throw new Error('Token 無效或缺 gist 權限 '+r.status);return r.json();})
     .then(function(list){
       var found=list.find(function(g){return g.description===SYNC_MARKER||(g.files&&g.files[SYNC_FILE]);});
-      if(found){_syncGistId=found.id;localStorage.setItem('sync_gist_id',found.id);return found.id;}
+      if(found){_syncGistId=found.id;localStorage.setItem(SYNC_KEYS.gist,found.id);return found.id;}
       return null;
     });
 }
@@ -268,9 +294,9 @@ function syncPush(opts){
       return fetch(url,{method:id?'PATCH':'POST',headers:ghHeaders(),body:JSON.stringify(body)})
         .then(function(r){if(!r.ok)throw new Error('上傳失敗 '+r.status);return r.json();})
         .then(function(g){
-          if(!id){_syncGistId=g.id;localStorage.setItem('sync_gist_id',g.id);}
-          _syncBase=payload._syncedAt;localStorage.setItem('sync_base',_syncBase);
-          _lastSyncAt=payload._syncedAt;localStorage.setItem('sync_last',_lastSyncAt);
+          if(!id){_syncGistId=g.id;localStorage.setItem(SYNC_KEYS.gist,g.id);}
+          _syncBase=payload._syncedAt;localStorage.setItem(SYNC_KEYS.base,_syncBase);
+          _lastSyncAt=payload._syncedAt;localStorage.setItem(SYNC_KEYS.last,_lastSyncAt);
           _localDirty=false;
           return{ok:true};
         });
@@ -294,8 +320,8 @@ function syncPull(opts){
       if(opts.background&&(_localDirty||isBusyEditing()))return;
       if(opts.manual&&_localDirty&&!confirm('這台有尚未上傳的變更,拉取會覆蓋掉,確定?'))return;
       applySync(remote);
-      _syncBase=remote._syncedAt;localStorage.setItem('sync_base',_syncBase);
-      _lastSyncAt=remote._syncedAt;localStorage.setItem('sync_last',_lastSyncAt);
+      _syncBase=remote._syncedAt;localStorage.setItem(SYNC_KEYS.base,_syncBase);
+      _lastSyncAt=remote._syncedAt;localStorage.setItem(SYNC_KEYS.last,_lastSyncAt);
       _localDirty=false;re();renderSyncModal();
       if(opts.manual)toast('已從雲端更新');
     });
@@ -304,8 +330,8 @@ function syncPull(opts){
 function syncEnable(pat){
   pat=(pat||'').trim();
   if(!pat){toast('請貼上 Token');return;}
-  _syncPat=pat;localStorage.setItem('sync_pat',pat);
-  _syncGistId='';_syncBase='';localStorage.removeItem('sync_gist_id');localStorage.removeItem('sync_base');
+  _syncPat=pat;localStorage.setItem(SYNC_KEYS.pat,pat);
+  _syncGistId='';_syncBase='';localStorage.removeItem(SYNC_KEYS.gist);localStorage.removeItem(SYNC_KEYS.base);
   toast('驗證中…');
   fetch('https://api.github.com/gists?per_page=100',{headers:ghHeaders(),cache:'no-store'})
     .then(function(r){if(!r.ok)throw new Error('Token 無效或缺 gist 權限 '+r.status);return r.json();})
@@ -314,14 +340,14 @@ function syncEnable(pat){
       if(!found){
         _syncBase='';return syncPush({manual:true}).then(function(){toast('已啟用雲端同步');renderSyncModal();});
       }
-      _syncGistId=found.id;localStorage.setItem('sync_gist_id',found.id);
+      _syncGistId=found.id;localStorage.setItem(SYNC_KEYS.gist,found.id);
       return _gistGet(found.id).then(function(o){
         var remoteHas=o&&dataCount(o)>0,localHas=dataCount(D)>0;
         if(remoteHas&&localHas){
           if(confirm('雲端已有這個 app 的資料,這台也有紀錄。\n\n「確定」= 用雲端覆蓋這台\n「取消」= 用這台覆蓋雲端')){
             _takeRemote(o);
           }else{
-            _syncBase=o._syncedAt||'';localStorage.setItem('sync_base',_syncBase);
+            _syncBase=o._syncedAt||'';localStorage.setItem(SYNC_KEYS.base,_syncBase);
             syncPush({manual:true});
           }
         }else if(remoteHas){
@@ -336,15 +362,16 @@ function syncEnable(pat){
 }
 function _takeRemote(o){
   applySync(o);
-  _syncBase=o._syncedAt||'';localStorage.setItem('sync_base',_syncBase);
-  _lastSyncAt=_syncBase;localStorage.setItem('sync_last',_lastSyncAt);
+  _syncBase=o._syncedAt||'';localStorage.setItem(SYNC_KEYS.base,_syncBase);
+  _lastSyncAt=_syncBase;localStorage.setItem(SYNC_KEYS.last,_lastSyncAt);
   _localDirty=false;re();toast('已啟用,採用雲端資料');renderSyncModal();
 }
 function syncDisable(){
   if(!confirm('停用雲端同步? 本機資料會保留,只是不再自動同步。'))return;
   _syncPat='';_syncGistId='';_syncBase='';_lastSyncAt='';_localDirty=false;
-  localStorage.removeItem('sync_pat');localStorage.removeItem('sync_gist_id');
-  localStorage.removeItem('sync_base');localStorage.removeItem('sync_last');
+  localStorage.removeItem(SYNC_KEYS.pat);localStorage.removeItem(SYNC_KEYS.gist);
+  localStorage.removeItem(SYNC_KEYS.base);localStorage.removeItem(SYNC_KEYS.last);
+  localStorage.setItem(SYNC_KEYS.migrated,'1');
   toast('已停用同步');re();renderSyncModal();
 }
 function fmtSyncTime(iso){if(!iso)return'—';var d=new Date(iso);return ff(d.getTime())+' '+ft(d.getTime());}
@@ -368,7 +395,7 @@ function syncSectionHTML(){
   if(!syncOn()){
     return '<p class="hint" style="margin:4px 0 14px">貼上你的 GitHub Token(需 gist 權限)。資料會存到你帳號底下的「私密 Gist」,多台裝置自動同步。Token 只存在這台瀏覽器,不會外流。</p>'+
        '<div class="ey">GITHUB TOKEN</div>'+
-       '<input id="syncPatInput" class="bare" placeholder="ghp_… 或 github_pat_…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" style="font-size:16.1px;padding:6px 0;margin:4px 0 16px">'+
+       '<input id="syncPatInput" class="bare" placeholder="ghp_… 或 github_pat_…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" value="'+(localStorage.getItem('sync_pat')||'').replace(/[^\w-]/g,'')+'" style="font-size:16.1px;padding:6px 0;margin:4px 0 16px">'+
        '<button class="bbtn" onclick="syncEnable(document.getElementById(\'syncPatInput\').value)">啟用雲端同步 <span>→</span></button>'+
        '<p class="hint" style="margin-top:14px">拿 Token:GitHub → Settings → Developer settings → Personal access tokens,建立時勾選 <b>gist</b> 權限即可。</p>';
   }
@@ -404,7 +431,7 @@ function renderSettings(){
 }
 function renderSyncModal(){renderSettings();}
 function syncInit(){
-  if(syncOn())syncPull({background:true});
+  migrateSharedSync().catch(function(){}).then(function(){if(syncOn())syncPull({background:true});});
   document.addEventListener('visibilitychange',function(){if(!document.hidden)syncPull({background:true});});
   window.addEventListener('focus',function(){syncPull({background:true});});
   setInterval(function(){if(!document.hidden)syncPull({background:true});},SYNC_POLL_MS);
